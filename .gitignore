@@ -1,0 +1,31 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.pdb
+*.mdb
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Packs de l'Unity Asset Store (licence : non redistribuables) - a importer separement
+/Assets/Pixel Adventure 1/
+/Assets/Pixel Adventure 1.meta
+/Assets/Game Sound Solutions - 8 bits Elements/
+/Assets/Game Sound Solutions - 8 bits Elements.meta
+/Assets/Epic Adventure Orchestral Background Music/
+/Assets/Epic Adventure Orchestral Background Music.meta
